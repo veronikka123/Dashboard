@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Dashboard</title>
+    <style>
+      body{
+        margin: 0;
+        background-color: lightblue;
+        font-family: Arial;
+     }
+      
+     .dashboard{
+       display: flex;
+       height: 100vh;
+     } 
+     .sidebar{
+       width: 100px;
+       background-color: pink;
+       color: white;
+       padding: 20px;
+     }
+     .sidebar h2{
+      margin-bottom: 10px;
+     }
+     .sidebar a{
+       display: block;
+       color: white;
+       margin: 10px 0;
+       text-decoration: none;
+       
+     }
+     .main{
+       display: flex;
+       flex: 1;
+       flex-direction: column;
+     }
+     .header{
+       display: flex;
+       justify-content: space-between ;
+       align-items: center;
+       padding: 10px 20px;
+       border-bottom: 2px solid black;
+       
+     }
+    </style>
+</head>
+<body>
+
+    <div class="dashboard">
+      <div class="sidebar">
+        <h2>Admin</h2>
+        <a href="pages/dashboard.html">Dashboard</a>
+        <a href="pages/user.html">User</a>
+        <a href="pages/orders.html">Orders</a>
+        <a href="pages/report.html">Reports</a>
+        <a href="pages/settings.html">Settings</a>
+      </div>
+
+      <div class="main">
+        <div class="header">
+          <h3>Dashboard</h3>
+          <div>Admin</div>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <h2>150</h2>
+            <p>Total User</p>
+          </div>
+          <div class="card">
+            <h2>150</h2>
+            <p>Total Sales</p>
+          </div>
+          <div class="card">
+            <h2>150</h2>
+            <p>Total Orders</p>
+          </div>
+        </div>
+
+        <div class="content">
+          <h2>Recent Orders</h2>
+          <table>
+            <tr>
+              <th>Order Id</th>
+              <th>Customer</th>
+              <th>Amount</th>
+            </tr>
+            <tr>
+              <td>V1</td>
+              <td>A1</td>
+              <td>1000</td>
+            </tr>
+            <tr>
+              <td>V2</td>
+              <td>A2</td>
+              <td>2000</td>
+            </tr>
+            <tr>
+              <td>V3</td>
+              <td>A3</td>
+              <td>3000</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
